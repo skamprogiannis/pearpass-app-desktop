@@ -393,7 +393,11 @@ export const RecordListView = ({
           </Folder>
         ))}
 
-      <RecordsSection ref={scrollContainerRef} style={{ height: totalHeight || undefined }}>
+      <RecordsSection
+        ref={scrollContainerRef}
+        data-vault-scroll-target="true"
+        style={{ height: totalHeight || undefined }}
+      >
         {flatItems.slice(startIndex, endIndex + 1).map((item) => {
           const top = itemOffsets[item.index]
           if (item.kind === 'header') {

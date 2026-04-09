@@ -10,9 +10,16 @@ import { LockCircleIcon } from '../../lib-react-components'
  *  onChange: (event: import('react').ChangeEvent<HTMLInputElement>) => void
  *  quantity?: number
  *  testId?: string
+ *  isMainSearch?: boolean
  * }} props
  */
-export const InputSearch = ({ value, onChange, quantity, testId }) => {
+export const InputSearch = ({
+  value,
+  onChange,
+  quantity,
+  testId,
+  isMainSearch = false
+}) => {
   const { i18n } = useLingui()
   return html`
     <${Container}>
@@ -21,6 +28,7 @@ export const InputSearch = ({ value, onChange, quantity, testId }) => {
       <//>
       <${Input}
         data-testid=${testId}
+        data-vault-main-search-input=${isMainSearch ? 'true' : undefined}
         placeholder=${i18n._('Search...')}
         value=${value}
         onChange=${onChange}

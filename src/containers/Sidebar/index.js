@@ -158,7 +158,7 @@ export const Sidebar = ({ sidebarSize = 'tight' }) => {
         <${PearPass}>PearPass<//>
       <//>
 
-      <${sideBarContent}>
+      <${sideBarContent} data-vault-scroll-target="true">
         <${DropdownSwapVault} vaults=${vaults} selectedVault=${vaultData} />
 
         <${SideBarCategories} sidebarSize=${sidebarSize} />

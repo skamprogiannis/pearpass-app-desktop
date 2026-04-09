@@ -100,6 +100,7 @@ export const MainView = () => {
       <${Wrapper}>
         <${SearchContainer}>
           <${InputSearch}
+            isMainSearch=${true}
             value=${searchValue}
             onChange=${(e) => setSearchValue(e.target.value)}
             quantity=${records?.length}

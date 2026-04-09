@@ -7,13 +7,19 @@ export const ListItemContainer = styled.div`
   align-items: center;
   justify-content: space-between;
   border-radius: 10px;
-  background-color: ${({ isSelected }) =>
-    isSelected ? 'rgba(134, 170, 172, 0.2)' : 'transparent'};
+  background-color: ${({ isSelected, $isActive }) =>
+    isSelected || $isActive ? 'rgba(134, 170, 172, 0.2)' : 'transparent'};
   border: 1px solid ${({ theme }) => theme.colors.grey100.mode1};
   cursor: pointer;
+  outline: none;
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     border-color: ${({ theme }) => theme.colors.primary400.mode1};
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 2px rgba(134, 170, 172, 0.35);
   }
 `
 export const ListItemInfo = styled.div`

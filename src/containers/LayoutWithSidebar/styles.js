@@ -8,6 +8,9 @@ export const LayoutWrapper = styled.div`
 
 export const SideBarWrapper = styled.div`
   flex-shrink: 0;
+  outline: none;
+  box-shadow: ${({ $isActive, theme }) =>
+    $isActive ? `inset 0 0 0 1px ${theme.colors.primary400.mode1}` : 'none'};
 `
 
 export const ContentWrapper = styled.div`
@@ -18,6 +21,9 @@ export const ContentWrapper = styled.div`
   align-items: center;
   align-self: stretch;
   background: ${({ theme }) => theme.colors.grey400.mode1};
+  outline: none;
+  box-shadow: ${({ $isActive, theme }) =>
+    $isActive ? `inset 0 0 0 1px ${theme.colors.primary400.mode1}` : 'none'};
 `
 
 export const SideViewWrapper = styled.div`
@@ -26,4 +32,7 @@ export const SideViewWrapper = styled.div`
   background: ${({ theme }) => theme.colors.grey500.mode1};
   border-left: 1px solid ${({ theme }) => theme.colors.grey300.mode1};
   padding: 24px 27px 0 27px;
+  outline: none;
+  box-shadow: ${({ $isActive, theme }) =>
+    $isActive ? `inset 0 0 0 1px ${theme.colors.primary400.mode1}` : 'none'};
 `

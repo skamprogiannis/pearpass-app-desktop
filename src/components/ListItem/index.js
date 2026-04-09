@@ -22,17 +22,29 @@ export const ListItem = ({
   itemName,
   itemDateText,
   onClick,
+  onFocus,
+  onKeyDown,
   onShareClick,
   onEditClick,
   onDeleteClick,
+  isActive,
   isSelected,
+  itemRef,
+  role,
+  tabIndex,
   testId,
   editTestId,
   deleteTestId
 }) => html`
   <${ListItemContainer}
+    ref=${itemRef}
     isSelected=${isSelected}
+    $isActive=${isActive}
     onClick=${onClick}
+    onFocus=${onFocus}
+    onKeyDown=${onKeyDown}
+    role=${role}
+    tabIndex=${tabIndex}
     data-testid=${testId}
   >
     <${ListItemInfo}>
